@@ -1,0 +1,22 @@
+import java.util.Scanner;
+
+class LCM {
+    static void main() {
+        Scanner scan = new Scanner(System.in);
+        System.out.print("Enter The First Number: ");
+        int a = scan.nextInt();
+        System.out.print("Enter The Second Number: ");
+        int b = scan.nextInt();
+        System.out.println(findLCM(a,b));
+    }
+    static int findLCM(int a, int b){
+        int res = Math.max(a,b);
+        while (true) {
+            if (res%a == 0 && res%b==0){
+                break;
+            }
+            res++;
+        }
+        return res;
+    }
+}
